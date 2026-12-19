@@ -125,6 +125,7 @@ pre .val.flash { background: #9a3412; color: #fff; transition: none; }
 .record-table { border-collapse: collapse; width: 100%; min-width: 520px; }
 .record-table th, .record-table td { text-align: left; vertical-align: top; padding: 0.6rem 0.8rem; border: 1px solid var(--line); }
 .record-table th { background: var(--soft); color: var(--blue); }
+.record-table a { word-break: break-all; }
 .record-q { margin-top: 1rem; }
 .record-q:first-child { margin-top: 0; }
 
